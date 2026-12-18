@@ -1121,6 +1121,35 @@ code {
   gap: 12px;
 }
 
+.dl-card-itch {
+  margin-bottom: 26px;
+  padding: 22px 22px;
+  border-color: var(--brass-dim);
+  background:
+    radial-gradient(420px 160px at 100% 0%, rgba(232, 163, 61, 0.14), transparent 70%),
+    var(--panel);
+}
+
+.dl-card-itch strong {
+  font-family: var(--font-heading);
+  font-size: 24px;
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+}
+
+.dl-card-itch .dl-note {
+  font-size: 12.5px;
+}
+
+.dl-group-title {
+  margin: 0 0 12px;
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  color: var(--brass);
+}
+
 .dl-card {
   display: flex;
   flex-direction: column;

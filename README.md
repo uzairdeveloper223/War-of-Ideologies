@@ -4,11 +4,12 @@
 a smaller, better-trained force can break a larger one.**
 
 War of Ideologies is a commercial, proprietary desktop game for **Linux and Windows**. The
-game's source code is private. This repository is the game's public home: the website, release
-downloads, credits, store information and support links.
+game's source code is private. This repository is the game's public home: the website, the free
+Field HQ server downloads, credits, store links and support.
 
+[Buy on itch.io](https://uzairdeveloper.itch.io/war-of-ideologies) ·
 [Website](https://uzairdeveloper223.github.io/War-of-Ideologies/) ·
-[Download the latest release](https://github.com/uzairdeveloper223/War-of-Ideologies/releases/latest) ·
+[Free Field HQ server](https://github.com/uzairdeveloper223/War-of-Ideologies/releases/latest) ·
 [Community Discord](https://discord.gg/XrUfP2Jb6f) ·
 [Report a problem](https://github.com/uzairdeveloper223/War-of-Ideologies/issues)
 
@@ -61,19 +62,12 @@ much larger conscript army — or encircle it and watch the pocket surrender.
 
 ![The cabinet: policies, research and national directives](screenshots/cabinet.webp)
 
-## Download and install
+## Buy and install the game
 
-Get the newest build from the
-[Releases page](https://github.com/uzairdeveloper223/War-of-Ideologies/releases/latest).
-Every release provides:
-
-| File | What it is |
-| --- | --- |
-| `WarOfIdeologies-<version>-linux.zip` | The game for Linux x86_64 |
-| `WarOfIdeologies-<version>-windows.zip` | The game for Windows x64 |
-| `WarOfIdeologies-Server-<version>-linux.zip` | The standalone Field HQ server for Linux x86_64 |
-| `WarOfIdeologies-Server-<version>-windows.zip` | The standalone Field HQ server for Windows x64 |
-| `latest.json`, `SHA256SUMS.txt` | Update manifest and checksums used by the in-game updater |
+The game is sold on itch.io:
+**[uzairdeveloper.itch.io/war-of-ideologies](https://uzairdeveloper.itch.io/war-of-ideologies)**.
+One purchase covers both the Linux x86_64 and Windows x64 builds. After buying, unzip the
+archive for your platform.
 
 **Linux:** unzip the archive, then run `./WarOfIdeologies.x86_64` from inside the extracted
 folder. If the file lost its executable bit, run `chmod +x WarOfIdeologies.x86_64` once.
@@ -82,12 +76,25 @@ folder. If the file lost its executable bit, run `chmod +x WarOfIdeologies.x86_6
 Windows SmartScreen may ask for confirmation the first time — choose **More info → Run anyway**.
 
 Both builds are self-contained: you do not need to install Godot, .NET or anything else.
-Verify a download against `SHA256SUMS.txt` in the same release if you want to be certain it
-arrived intact.
+The game starts fullscreen; you can switch to a window in **Settings → DISPLAY**.
 
 **System requirements** — 64-bit Linux or Windows 10/11 desktop with OpenGL 3.3-compatible
 graphics; mouse and keyboard. No account or internet connection is needed for single-player.
-The game starts fullscreen; you can switch to a window in **Settings → DISPLAY**.
+
+## Free Field HQ server
+
+The standalone **Field HQ server** is free for everyone — anyone can download it and host a
+campaign. Get it from the
+[Releases page](https://github.com/uzairdeveloper223/War-of-Ideologies/releases/latest):
+
+| File | What it is |
+| --- | --- |
+| `WarOfIdeologies-Server-<version>-linux.zip` | The standalone Field HQ server for Linux x86_64 (free) |
+| `WarOfIdeologies-Server-<version>-windows.zip` | The standalone Field HQ server for Windows x64 (free) |
+| `latest.json`, `SHA256SUMS.txt` | Update manifest and checksums; verify the server zips against `SHA256SUMS.txt` |
+
+The server is self-contained too. Unzip it in its own folder and run it — see
+[Field HQ multiplayer](#field-hq-multiplayer) below for the full walkthrough.
 
 ## Field HQ multiplayer
 
@@ -236,6 +243,7 @@ appears under **CREDITS** on the game's title screen.
 
 ## Support and community
 
+- **Store page:** https://uzairdeveloper.itch.io/war-of-ideologies
 - **Bug reports and suggestions:** open an issue on the
   [issue tracker](https://github.com/uzairdeveloper223/War-of-Ideologies/issues). Please
   include your game version, operating system, what you were doing, and what happened.
