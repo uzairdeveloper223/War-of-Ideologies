@@ -1,0 +1,66 @@
+name: Bug report
+description: Something in the game or the Field HQ server went wrong.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a problem. Please do not attach personal data, server passwords, IP addresses or Discord/GitHub tokens.
+  - type: input
+    id: version
+    attributes:
+      label: Game / server version
+      description: Shown in the bottom corner of the title screen, or with `--version` for the server.
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Linux
+        - Windows
+        - Other / not sure
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Mode
+      options:
+        - Single-player campaign
+        - Challenge, skirmish or tutorial
+        - Combat Lab
+        - Field HQ multiplayer (player)
+        - Field HQ server (operator)
+        - Website / download
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the problem and, if you can, the exact message you saw.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Start ...
+        2. Select ...
+        3. The game ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect instead?
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else?
+      description: A screenshot, the scenario and country you were playing, or server console output (remove addresses and passwords first).

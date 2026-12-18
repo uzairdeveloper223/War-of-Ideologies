@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Download and release notes
+    url: https://github.com/uzairdeveloper223/War-of-Ideologies/releases
+    about: Get the latest Linux and Windows builds and read what changed.
+  - name: Website
+    url: https://uzairdeveloper223.github.io/War-of-Ideologies/
+    about: Screenshots, features and the Field HQ multiplayer guide.

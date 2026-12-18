@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>War of Ideologies — WW2 grand strategy for Linux and Windows</title>
+  <meta name="description" content="War of Ideologies is a WW2 grand-strategy game where armies are living dots, supply lines decide campaigns, and a smaller, better-trained force can break a larger one. Single-player and 2–12 player Field HQ multiplayer for Linux and Windows.">
+  <meta name="theme-color" content="#0a101c">
+  <meta property="og:title" content="War of Ideologies">
+  <meta property="og:description" content="A WW2 grand-strategy game where armies are living dots and supply lines decide campaigns. For Linux and Windows.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="screenshots/title.webp">
+  <link rel="icon" href="screenshots/title.webp" type="image/webp">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="War of Ideologies — back to top">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">WAR <em>OF</em> IDEOLOGIES</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span class="nav-toggle-label">MENU</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="#game">THE GAME</a>
+        <a href="#features">FEATURES</a>
+        <a href="#screenshots">SCREENSHOTS</a>
+        <a href="#field-hq">FIELD HQ</a>
+        <a href="#credits">CREDITS</a>
+        <a class="nav-download" href="#download">DOWNLOAD</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============================================================ HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>EUROPE &middot; 1 JANUARY 1936</p>
+          <h1 id="hero-title" class="hero-title">
+            <span class="hero-war">WAR</span>
+            <span class="hero-line2"><span class="hero-of">OF</span> IDEOLOGIES</span>
+          </h1>
+          <div class="rule" aria-hidden="true"></div>
+          <p class="hero-lead">
+            A WW2 grand-strategy game where armies are living dots, supply lines decide
+            campaigns, and a smaller, better-trained force can break a larger one.
+          </p>
+          <p class="hero-body">
+            Govern a nation from one atlas: cabinet, economy, research and national directives;
+            diplomacy, pacts and statecraft; armies that march, dig in, fight and surrender as
+            dots on a real 1936 map. Play alone, or share a campaign with two to twelve commanders
+            over Field HQ.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#download">DOWNLOAD <span class="btn-sub">LINUX &middot; WINDOWS</span></a>
+            <a class="btn btn-secondary" href="#field-hq">EXPLORE FIELD HQ</a>
+          </div>
+          <p class="hero-meta">
+            <span>VERSION <strong data-release-version>1.0.0</strong></span>
+            <span>DESKTOP ONLY</span>
+            <span>PROPRIETARY</span>
+          </p>
+        </div>
+
+        <figure class="hero-shot">
+          <div class="plate">
+            <div class="plate-bar">
+              <span>PLATE I</span>
+              <span>TITLE &middot; EUROPE 1936</span>
+            </div>
+            <button class="shot shot-hero" type="button" data-shot="screenshots/title.webp" data-caption="The title screen: Europe on the eve of war." aria-label="Enlarge the title screen screenshot">
+              <img src="screenshots/title.webp" width="1600" height="900" alt="War of Ideologies title screen: a dark navy map of Europe beside the title WAR OF IDEOLOGIES and its main menu." fetchpriority="high">
+            </button>
+            <div class="plate-foot">
+              <span>494 PROVINCES</span>
+              <span>40 NATIONS</span>
+              <span>8 MAP MODES</span>
+            </div>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============================================================ STATS -->
+    <section class="stat-strip" aria-label="The game at a glance">
+      <div class="wrap stat-grid">
+        <div class="stat"><strong>494</strong><span>PROVINCES</span></div>
+        <div class="stat"><strong>40</strong><span>NATIONS</span></div>
+        <div class="stat"><strong>56</strong><span>TECHNOLOGIES</span></div>
+        <div class="stat"><strong>20</strong><span>NATIONAL DIRECTIVES</span></div>
+        <div class="stat"><strong>44</strong><span>EVENTS &amp; RAILS</span></div>
+        <div class="stat"><strong>2&ndash;12</strong><span>FIELD HQ SEATS</span></div>
+      </div>
+    </section>
+
+    <!-- ============================================================ GAME -->
+    <section class="section" id="game" aria-labelledby="game-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>THE GAME</p>
+          <h2 id="game-title">The war is fought with ideas<br><span class="accent">as much as armies.</span></h2>
+        </div>
+
+        <div class="game-layout">
+          <div class="game-text">
+            <p>
+              It is 1 January 1936. Europe is an armed camp of democracies, dictatorships,
+              monarchies and factions, and every one of them is watching the others. Take command
+              of a nation and run the whole war effort from a single atlas &mdash; the map is
+              always in front of you, and every panel is temporary.
+            </p>
+            <p>
+              Battles are not decided by numbers alone. Training, equipment, morale,
+              organisation, terrain, supply, doctrine and commanders all multiply into the
+              result, and every factor is shown in the interface so a defeat can always be
+              explained in one line.
+            </p>
+            <div class="formula" role="group" aria-label="Effective power formula">
+              <span class="formula-label">EFFECTIVE POWER</span>
+              <span class="formula-body">Troops &times; Training &times; Equipment &times; Morale &times; Organisation &times; Terrain &times; Supply &times; Doctrine &times; Commander</span>
+              <span class="formula-note">20,000 veterans in forest can hold against 25,000 conscripts.</span>
+            </div>
+          </div>
+
+          <figure class="figure">
+            <button class="shot" type="button" data-shot="screenshots/campaign.webp" data-caption="The 1936 campaign atlas with the province panel open." aria-label="Enlarge the campaign atlas screenshot">
+              <img src="screenshots/campaign.webp" width="1600" height="900" alt="The campaign map of Europe with the German Reich selected and a province panel for Cologne showing terrain, supply, buildings and forces." loading="lazy">
+            </button>
+            <figcaption><span>01</span> The 1936 atlas &mdash; a province selected, its terrain, supply and garrison in view.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ FEATURES -->
+    <section class="section section-alt" id="features" aria-labelledby="features-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>WHAT IS IN THE GAME</p>
+          <h2 id="features-title">Six levers of a war effort</h2>
+          <p class="section-lead">Everything you decide is a real rule in the simulation, never a cosmetic button.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-num">01</span>
+            <h3>The Atlas</h3>
+            <p>
+              A 1936 map of Europe built from Natural Earth geography: 494 provinces, 40
+              countries, coastlines, rivers, lakes, mountains and the cities of the time.
+              Eight map modes recolor the same provinces &mdash; terrain, supply, industry,
+              unrest and more &mdash; and province borders, country borders, rivers and markers
+              can each be toggled off.
+            </p>
+            <p class="tags"><span>494 PROVINCES</span><span>8 MAP MODES</span><span>REAL GEOGRAPHY</span></p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-num">02</span>
+            <h3>Armies in Motion</h3>
+            <p>
+              Infantry, armour, motorised and specialist divisions &mdash; each a dot you can
+              select, march, split, reinforce, retrain, set to a stance, or place on a front.
+              Generals carry standing orders, an operation planner shapes the big push, and air
+              wings, fleets and naval landings extend the fight beyond the ground.
+            </p>
+            <p class="tags"><span>GREEN &rarr; ELITE</span><span>STANCES</span><span>GENERALS</span><span>AIR &amp; SEA</span></p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-num">03</span>
+            <h3>Supply &amp; Pockets</h3>
+            <p>
+              Cutting a corridor cuts the divisions inside it. Supply runs from home industry
+              through hubs and ports to the front; cut-off provinces and divisions lose
+              effectiveness, and a pocket that closes can surrender whole. The map warns you in
+              amber before the ring seals.
+            </p>
+            <p class="tags"><span>SUPPLY LINES</span><span>ENCIRCLEMENT</span><span>SURRENDER</span></p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-num">04</span>
+            <h3>The Home Front</h3>
+            <p>
+              Tax, conscription and propaganda levers sit beside national stability and
+              provincial unrest. Build 12 kinds of structures, research 56 technologies with
+              ahead-of-time costs, and adopt 20 national directives &mdash; all from one cabinet
+              and a live ledger strip.
+            </p>
+            <p class="tags"><span>12 BUILDINGS</span><span>56 TECHNOLOGIES</span><span>20 DIRECTIVES</span></p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-num">05</span>
+            <h3>Statecraft</h3>
+            <p>
+              Declare war, then negotiate the peace with terms: reparations, a change of
+              government, a puppet, demilitarised land, liberation. Forge alliances, pacts,
+              trade agreements and guarantees; grant or demand military access; send lend-lease,
+              sanction, run propaganda, back coups, release puppets and build blocs. Offers
+              that need an answer arrive at a proper desk.
+            </p>
+            <p class="tags"><span>PEACE TERMS</span><span>ALLIANCES &amp; PACTS</span><span>LEND-LEASE</span><span>COUPS</span></p>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-num">06</span>
+            <h3>A Living World</h3>
+            <p>
+              World tension, a running news feed, 36 procedural decision events and eight
+              historical event rails keep the world moving. A Chief of Staff sets three
+              priorities. Beyond the 1936 sandbox there is a historical 1939 start, seeded
+              procedural campaigns, six hand-built challenges, a skirmish and a guided Winter
+              War tutorial. Single-player campaigns autosave every ten days and when you leave
+              for the title, without touching your three manual slots.
+            </p>
+            <p class="tags"><span>1936 &amp; 1939</span><span>SEEDED CAMPAIGNS</span><span>6 CHALLENGES</span><span>AUTOSAVE</span></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ SCREENSHOTS -->
+    <section class="section" id="screenshots" aria-labelledby="screenshots-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>FROM THE WAR ROOM</p>
+          <h2 id="screenshots-title">Screenshots</h2>
+          <p class="section-lead">Select any plate to enlarge it.</p>
+        </div>
+
+        <div class="gallery">
+          <figure class="gallery-item wide">
+            <button class="shot" type="button" data-shot="screenshots/nation-select.webp" data-caption="Choose your nation: 40 countries with their difficulty, army and description." aria-label="Enlarge: choose your nation">
+              <img src="screenshots/nation-select.webp" width="1600" height="900" alt="Nation select screen listing countries such as the Soviet Union, German Reich, United Kingdom, Italy and France beside a map and a country brief." loading="lazy">
+            </button>
+            <figcaption>Choose your nation</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <button class="shot" type="button" data-shot="screenshots/battle-report.webp" data-caption="A battle report: every factor, on both sides, in the open." aria-label="Enlarge: battle report">
+              <img src="screenshots/battle-report.webp" width="1600" height="900" alt="A battle report for the battle of Maastricht comparing two divisions with casualty figures and a list of factor multipliers." loading="lazy">
+            </button>
+            <figcaption>Battle report</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <button class="shot" type="button" data-shot="screenshots/cabinet.webp" data-caption="The cabinet: policy levers, research and national directives in one paused modal." aria-label="Enlarge: the cabinet">
+              <img src="screenshots/cabinet.webp" width="1600" height="900" alt="The cabinet screen showing policy levers for taxation, conscription and propaganda." loading="lazy">
+            </button>
+            <figcaption>The cabinet</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <button class="shot" type="button" data-shot="screenshots/world-situation.webp" data-caption="World situation: wars, blocs, alliances, guarantees, treaties, puppets and news." aria-label="Enlarge: world situation board">
+              <img src="screenshots/world-situation.webp" width="1600" height="900" alt="The world situation board listing active wars and their dates." loading="lazy">
+            </button>
+            <figcaption>World situation</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <button class="shot" type="button" data-shot="screenshots/combat-lab.webp" data-caption="The Combat Lab: test a matchup against the resolver the campaign uses." aria-label="Enlarge: combat lab">
+              <img src="screenshots/combat-lab.webp" width="1600" height="900" alt="The Combat Lab screen with controls for setting up a battle." loading="lazy">
+            </button>
+            <figcaption>Combat Lab</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <button class="shot" type="button" data-shot="screenshots/field-hq.webp" data-caption="The Field HQ join desk: paste the address your server printed." aria-label="Enlarge: Field HQ join desk">
+              <img src="screenshots/field-hq.webp" width="1600" height="900" alt="The Field HQ multiplayer join desk with fields for the server address, commander name, room password, and a JOIN SERVER button." loading="lazy">
+            </button>
+            <figcaption>Field HQ join desk</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <button class="shot" type="button" data-shot="screenshots/settings.webp" data-caption="Settings: audio, display, map layers, gameplay, accessibility, controls and language." aria-label="Enlarge: settings">
+              <img src="screenshots/settings.webp" width="1600" height="900" alt="The settings screen open on the gameplay tab, with options for starting speed, auto-pause and wheel zoom step." loading="lazy">
+            </button>
+            <figcaption>Settings</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <button class="shot" type="button" data-shot="screenshots/update-prompt.webp" data-caption="The in-app update prompt, driven by latest.json on GitHub Releases." aria-label="Enlarge: update prompt">
+              <img src="screenshots/update-prompt.webp" width="1600" height="900" alt="An in-app update dialog announcing a newer version with release notes and a button to open the release page." loading="lazy">
+            </button>
+            <figcaption>Update prompt</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ FIELD HQ -->
+    <section class="section section-alt" id="field-hq" aria-labelledby="hq-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>FIELD HQ MULTIPLAYER</p>
+          <h2 id="hq-title">Share one war.<br><span class="accent">Two to twelve seats.</span></h2>
+          <p class="section-lead">
+            A host-authoritative campaign run by a separate Field HQ server app. No central
+            service, no accounts: the server belongs to whoever runs it.
+          </p>
+        </div>
+
+        <div class="hq-layout">
+          <ol class="hq-steps">
+            <li>
+              <span class="step-num">01</span>
+              <div>
+                <h3>Run the server</h3>
+                <p>
+                  Download the standalone server from the release, unzip it in its own folder and
+                  start <code>WarOfIdeologies.Server</code> (Windows:
+                  <code>WarOfIdeologies.Server.exe</code>). On first run it asks for your
+                  <strong>operator name</strong> and remembers it. On a desktop it opens a
+                  browser <strong>operator dashboard</strong>; without a display it opens a
+                  full-screen terminal UI, and with <code>--headless</code> or redirected output
+                  a plain console.
+                </p>
+              </div>
+            </li>
+            <li>
+              <span class="step-num">02</span>
+              <div>
+                <h3>Share the printed address</h3>
+                <p>
+                  The server prints a Local URL and LAN URLs. For players anywhere in the world,
+                  start it with <code>--tunnel</code> (or type <code>tunnel</code> at the
+                  console): it opens a secure public link and prints a <code>wss://</code>
+                  Public URL to send to the other commanders.
+                </p>
+              </div>
+            </li>
+            <li>
+              <span class="step-num">03</span>
+              <div>
+                <h3>Join from the title screen</h3>
+                <p>
+                  Choose <strong>FIELD HQ &middot; MULTIPLAYER</strong>, paste the address, enter your
+                  commander name and room password, then join. Pick a nation in the lobby, press
+                  <strong>READY UP</strong>, and the server starts the campaign.
+                </p>
+              </div>
+            </li>
+            <li>
+              <span class="step-num">04</span>
+              <div>
+                <h3>Fight your own war</h3>
+                <p>
+                  The server owns the clock and sends each seat only what its nation can see, with
+                  fog of war, snapshots, reconnect tokens and the operator's controls: assign
+                  nations, mark seats ready, kick or ban, unban, pause or resume the clock,
+                  change its speed, advance a single day and broadcast a notice. There is no AI: every country without a player stays a grey neutral
+                  state that never makes deals or declares war, and the map labels which
+                  commander owns which state.
+                </p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="terminal" role="group" aria-label="Example server session">
+            <div class="terminal-bar">
+              <span class="terminal-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span>WarOfIdeologies.Server &mdash; LINUX x86_64</span>
+            </div>
+<pre><code><span class="t-dim">$</span> ./WarOfIdeologies.Server --name "Uzair" --password front --max-players 12
+
+  War of Ideologies Field HQ Server 1.0.0
+  Operator    : Uzair
+  Machine ID  : 29f573b2&hellip;  <span class="t-dim">(hashed hardware fingerprint)</span>
+  Local URL   : ws://127.0.0.1:8787/join?room=K7M2Q4
+  LAN URL     : ws://192.168.1.20:8787/join?room=K7M2Q4
+  Local page  : http://127.0.0.1:8787/
+
+<span class="t-brass">hq&gt;</span> status
+  Phase: LOBBY &middot; Seats: 1/12 &middot; Speed: 0
+
+<span class="t-brass">hq&gt;</span> start
+  Campaign started: Sandbox-1936</code></pre>
+            <p class="terminal-note">
+              Operator commands: <code>status</code> <code>seats</code> <code>start</code>
+              <code>pause</code> <code>resume</code> <code>speed</code> <code>day</code>
+              <code>ready</code> <code>assign</code> <code>kick</code> <code>unban</code>
+              <code>say</code> <code>tunnel</code> <code>help</code> <code>quit</code>
+            </p>
+          </div>
+        </div>
+
+        <div class="hq-facts">
+          <div class="fact">
+            <h3>Truly separate</h3>
+            <p>The server is its own executable with its own console, profile and data folder &mdash; the game only needs its URL.</p>
+          </div>
+          <div class="fact">
+            <h3>Private by construction</h3>
+            <p>It stores a hashed hardware fingerprint that changes only with the whole machine, falls back to a random id, and keeps its data on the operator's computer.</p>
+          </div>
+          <div class="fact">
+            <h3>Server-driven war</h3>
+            <p>The server owns the simulation and every verdict. Clients send orders; the server checks ownership, resources and visibility before changing anything.</p>
+          </div>
+          <div class="fact">
+            <h3>LAN or internet</h3>
+            <p>Play on one network with nothing else installed, or expose the server through a Cloudflare Quick Tunnel or port forward for a <code>wss://</code> address.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ DOWNLOAD -->
+    <section class="section" id="download" aria-labelledby="download-title">
+      <div class="wrap">
+        <div class="download-panel">
+          <div class="download-copy">
+            <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>DOWNLOAD</p>
+            <h2 id="download-title">Take command of 1936</h2>
+            <p class="download-status">
+              LATEST RELEASE <strong data-release-version>1.0.0</strong>
+              <span class="status-sep" aria-hidden="true">/</span>
+              <a href="https://github.com/uzairdeveloper223/War-of-Ideologies/releases/latest" data-release-link>ALL RELEASES ON GITHUB</a>
+            </p>
+            <p class="download-notes" data-release-notes>
+              Self-contained builds for Linux and Windows. No launcher or account required &mdash; unzip and run.
+            </p>
+
+            <div class="download-grid">
+              <a class="dl-card" data-download="linux" href="https://github.com/uzairdeveloper223/War-of-Ideologies/releases/latest">
+                <span class="dl-os">GAME &middot; LINUX</span>
+                <strong>WarOfIdeologies-<span data-release-version>1.0.0</span>-linux.zip</strong>
+                <span class="dl-note">x86_64 &middot; unzip, then run <code>./WarOfIdeologies.x86_64</code></span>
+              </a>
+              <a class="dl-card" data-download="windows" href="https://github.com/uzairdeveloper223/War-of-Ideologies/releases/latest">
+                <span class="dl-os">GAME &middot; WINDOWS</span>
+                <strong>WarOfIdeologies-<span data-release-version>1.0.0</span>-windows.zip</strong>
+                <span class="dl-note">x64 &middot; unzip, then run <code>WarOfIdeologies.exe</code></span>
+              </a>
+              <a class="dl-card" data-download="server-linux" href="https://github.com/uzairdeveloper223/War-of-Ideologies/releases/latest">
+                <span class="dl-os">FIELD HQ SERVER &middot; LINUX</span>
+                <strong>WarOfIdeologies-Server-<span data-release-version>1.0.0</span>-linux.zip</strong>
+                <span class="dl-note">Self-contained &middot; run <code>./WarOfIdeologies.Server</code></span>
+              </a>
+              <a class="dl-card" data-download="server-windows" href="https://github.com/uzairdeveloper223/War-of-Ideologies/releases/latest">
+                <span class="dl-os">FIELD HQ SERVER &middot; WINDOWS</span>
+                <strong>WarOfIdeologies-Server-<span data-release-version>1.0.0</span>-windows.zip</strong>
+                <span class="dl-note">Self-contained &middot; run <code>WarOfIdeologies.Server.exe</code></span>
+              </a>
+            </div>
+
+            <p class="download-foot">
+              SHA-256 checksums: <a href="https://github.com/uzairdeveloper223/War-of-Ideologies/releases/latest/download/SHA256SUMS.txt" data-checksums>SHA256SUMS.txt</a>.
+              Windows may show a SmartScreen prompt because the build is not code-signed.
+              The game checks the release manifest at launch and offers a newer version when one is published.
+            </p>
+          </div>
+
+          <aside class="req-card" aria-labelledby="req-title">
+            <h3 id="req-title">SYSTEM REQUIREMENTS</h3>
+            <dl>
+              <dt>OS</dt>
+              <dd>Linux x86_64 or Windows 10/11 (64-bit)</dd>
+              <dt>Graphics</dt>
+              <dd>OpenGL 3.3-compatible desktop drivers</dd>
+              <dt>Input</dt>
+              <dd>Mouse and keyboard; hotkeys are rebindable</dd>
+              <dt>Display</dt>
+              <dd>Fullscreen by default, 1280&times;720 base layout, UI scale 85&ndash;130%</dd>
+              <dt>Network</dt>
+              <dd>None for single-player; LAN or internet for Field HQ</dd>
+            </dl>
+            <p class="req-note">
+              <strong>Accessibility:</strong> colourblind-safe palette with unit shapes, reduce
+              motion, adjustable starting speed, auto-pause on battle, map layer toggles.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ CREDITS -->
+    <section class="section section-alt" id="credits" aria-labelledby="credits-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>CREDITS &amp; LICENCE</p>
+          <h2 id="credits-title">Built by one hand,<br><span class="accent">standing on good work.</span></h2>
+        </div>
+
+        <div class="credits-layout">
+          <div class="credits-copy">
+            <p>
+              <strong>War of Ideologies is proprietary software.</strong> Game design, simulation,
+              code, user interface, atlas generation and the &ldquo;The Pocket&rdquo; icon are
+              original work by <strong>Uzair Mughal</strong>, &copy; 2026 Uzair Mughal. All rights
+              reserved. The game is not open source and may not be copied, redistributed, sold or
+              reverse engineered without written permission.
+            </p>
+            <p>
+              Third-party components remain under their own licences, which cover those components
+              only. Full sources and licence texts are in
+              <a href="CREDITS.md">CREDITS.md</a>, and the same attribution appears under
+              <strong>CREDITS</strong> on the title screen.
+            </p>
+            <blockquote class="music-quote">
+              &ldquo;Oppressive Gloom&rdquo;, &ldquo;Stay the Course&rdquo;, &ldquo;Crusade&rdquo;,
+              &ldquo;Long Road Ahead&rdquo; and &ldquo;For the Fallen&rdquo; &mdash; Kevin MacLeod
+              (incompetech.com), licensed under Creative Commons: By Attribution 4.0.
+            </blockquote>
+            <p class="credits-links">
+              <a class="btn btn-secondary btn-small" href="CREDITS.md">FULL CREDITS</a>
+              <a class="btn btn-secondary btn-small" href="LICENSE">LICENCE</a>
+            </p>
+          </div>
+
+          <table class="credits-table">
+            <caption class="visually-hidden">Third-party components and their licences</caption>
+            <thead>
+              <tr><th scope="col">COMPONENT</th><th scope="col">AUTHOR / SOURCE</th><th scope="col">LICENCE</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Godot Engine</td><td>godotengine.org</td><td>MIT</td></tr>
+              <tr><td>.NET runtime</td><td>dotnet.microsoft.com</td><td>MIT</td></tr>
+              <tr><td>Barlow Condensed</td><td>Google Fonts</td><td>SIL OFL 1.1</td></tr>
+              <tr><td>IBM Plex Sans &amp; Mono</td><td>IBM</td><td>SIL OFL 1.1</td></tr>
+              <tr><td>Five music pieces</td><td>Kevin MacLeod</td><td>CC BY 4.0</td></tr>
+              <tr><td>Geography</td><td>Natural Earth 1:10m</td><td>Public domain</td></tr>
+              <tr><td>Everything else</td><td>Uzair Mughal</td><td>Proprietary</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="subject-note">
+          <strong>A note on the subject.</strong> War of Ideologies is a work of historical fiction
+          set in Europe in the late 1930s and early 1940s. It treats war, occupation and political
+          ideologies in the abstract as systems to understand and command. It does not depict
+          atrocities or use hate symbols.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <div>
+          <strong>WAR OF IDEOLOGIES</strong>
+          <span>&copy; 2026 Uzair Mughal. All rights reserved. Proprietary software.</span>
+        </div>
+      </div>
+      <nav class="footer-nav" aria-label="Footer links">
+        <a href="https://github.com/uzairdeveloper223/War-of-Ideologies/releases" rel="noopener">RELEASES</a>
+        <a href="https://github.com/uzairdeveloper223/War-of-Ideologies/issues" rel="noopener">ISSUES</a>
+        <a href="https://discord.gg/XrUfP2Jb6f" rel="noopener">DISCORD</a>
+        <a href="README.md">README</a>
+        <a href="CREDITS.md">CREDITS</a>
+        <a href="LICENSE">LICENCE</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <dialog class="lightbox" id="lightbox" aria-label="Screenshot viewer">
+    <div class="lightbox-inner">
+      <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close screenshot viewer">CLOSE &times;</button>
+      <figure class="lightbox-figure">
+        <img id="lightbox-image" src="" alt="">
+        <figcaption>
+          <span id="lightbox-caption"></span>
+          <span class="lightbox-count" id="lightbox-count"></span>
+        </figcaption>
+      </figure>
+      <div class="lightbox-nav">
+        <button id="lightbox-prev" type="button" aria-label="Previous screenshot">&larr; PREV</button>
+        <button id="lightbox-next" type="button" aria-label="Next screenshot">NEXT &rarr;</button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

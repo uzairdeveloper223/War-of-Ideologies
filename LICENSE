@@ -1,0 +1,29 @@
+War of Ideologies — Proprietary Licence
+
+Copyright (c) 2026 Uzair Mughal. All rights reserved.
+
+This software, including its source code, game data, artwork, text, and documentation
+(the "Software"), is the proprietary property of Uzair Mughal and is protected by
+copyright law.
+
+No permission is granted to copy, modify, merge, publish, distribute, sublicense,
+sell, rent, or otherwise make the Software or any part of it available to any third
+party without the prior written permission of the copyright holder.
+
+A purchaser or recipient of a compiled copy of the game is granted a personal,
+non-exclusive, non-transferable licence to play it for personal, non-commercial
+entertainment. This licence does not include the right to redistribute, resell,
+decompile, reverse engineer, or create derivative works from the Software, except
+where such rights cannot be excluded by applicable law.
+
+Third-party components included with or required by the Software (the Godot Engine,
+the .NET runtime, typefaces, music, and public-domain geographic data) remain under
+their own licences and are credited in assets/CREDITS.md. Those licences apply to
+those components only and do not grant any rights in the Software itself.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
+OTHER DEALINGS IN THE SOFTWARE.
