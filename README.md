@@ -202,10 +202,11 @@ tunnel or another reverse proxy in front of the server's port, then start the se
 ## Updates
 
 At launch the game quietly asks GitHub Releases for its `latest.json` manifest. If a newer
-version is published, a prompt shows the release notes and a download button for your
-platform. Nothing is installed behind your back: the button opens the release download in
-your browser so you can unpack it yourself. You can also update any time by downloading the
-latest release manually.
+version is published, a prompt shows the release notes and a download button. Nothing is
+installed behind your back: the button opens the game's itch.io page in your browser, where
+existing buyers can download the new build without paying again. You can also update any time
+by visiting your itch.io purchase page. The Field HQ server is updated from the Releases page
+or the website's download section.
 
 ![The in-app update prompt](screenshots/update-prompt.webp)
 
